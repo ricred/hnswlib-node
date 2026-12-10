@@ -1,6 +1,6 @@
 {
   "name": "hnswlib-node",
-  "version": "3.0.0",
+  "version": "3.0.0-rlmservice.1",
   "description": "Node.js bindings for Hnswlib",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -15,9 +15,9 @@
   ],
   "gypfile": true,
   "scripts": {
-    "prepare": "husky install",
+    "install": "node-gyp rebuild --clang=0",
     "build": "node-gyp build",
-    "rebuild": "node-gyp rebuild",
+    "rebuild": "node-gyp rebuild --clang=0",
     "test": "vitest run",
     "lint": "biome check .",
     "format": "biome check --write .",
